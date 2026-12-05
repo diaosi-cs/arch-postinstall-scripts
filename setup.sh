@@ -15,7 +15,7 @@ sudo pacman -S --needed --noconfirm \
 	grim slurp brightnessctl udiskie otf-font-awesome \
 	network-manager-applet blueman bluez-obex power-profiles-daemon thermald hplip \
 	fcitx5 fcitx5-configtool fcitx5-chinese-addons nwg-look gnome-themes-extra \
-	kitty nautilus loupe papers mpv gnome-text-editor gnome-system-monitor gnome-calculator gnome-boxes \
+	kitty nautilus loupe papers mpv gnome-text-editor gnome-calculator gnome-boxes \
 	github-cli fastfetch nano htop
 
 sudo systemctl enable sddm power-profiles-daemon thermald
