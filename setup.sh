@@ -10,12 +10,12 @@ sudo sed -i 's/^#\?ParallelDownloads = .*/ParallelDownloads = 10/' /etc/pacman.c
 sudo pacman -Syu --noconfirm
 
 sudo pacman -S --needed --noconfirm \
-	hyprland xdg-desktop-portal-hyprland hyprpolkitagent qt5-wayland qt6-wayland sddm \
-	hyprlock hypridle hyprpaper hyprlauncher hyprsunset waybar dunst \
-	grim slurp brightnessctl udiskie otf-font-awesome \
-	network-manager-applet blueman bluez-obex power-profiles-daemon thermald hplip \
-	fcitx5 fcitx5-configtool fcitx5-chinese-addons nwg-look gnome-themes-extra \
-	kitty nautilus loupe papers mpv gnome-text-editor gnome-calculator gnome-boxes \
+	dunst grim hyprland kitty qt5-wayland qt6-wayland slurp xdg-desktop-portal-hyprland \
+	intel-media-driver vpl-gpu-rt vulkan-intel sddm nano htop nautilus hyprpolkitagent hyprlauncher \
+	waybar otf-font-awesome hyprpaper hyprlock hypridle hyprsunset brightnessctl udiskie \
+	network-manager-applet blueman bluez-obex power-profiles-daemon thermald \
+	fcitx5-configtool fcitx5-chinese-addons hplip nwg-look gnome-themes-extra \
+	gnome-text-editor papers loupe mpv gnome-calculator gnome-boxes \
 	github-cli fastfetch nano htop
 
 sudo systemctl enable sddm power-profiles-daemon thermald
