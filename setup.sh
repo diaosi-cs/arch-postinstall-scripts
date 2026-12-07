@@ -2,13 +2,14 @@
 set -eu
 
 if [ "$EUID" -eq 0 ]; then
-	echo "Don't run this script with sudo! Run it as your normal user." && exit 1
+	echo "Setup cannot continue with elevated privileges." && exit 1
 fi
 
-sudo sed -i 's/^#\?ParallelDownloads = .*/ParallelDownloads = 10/' /etc/pacman.conf
-sudo pacman -Syu --noconfirm
+echo "Welcome to Setup."
 
-sudo pacman -S --needed --noconfirm \
+sudo sed -i 's/^#\?ParallelDownloads = .*/ParallelDownloads = 10/' /etc/pacman.conf
+
+sudo pacman -Syu --needed --noconfirm \
 	dunst grim hyprland kitty slurp xdg-desktop-portal-hyprland \
 	nano htop intel-media-driver vpl-gpu-rt vulkan-intel sddm \
 	nautilus hyprpolkitagent hyprlauncher waybar otf-font-awesome \
@@ -32,4 +33,4 @@ fi
 paru -S --needed --noconfirm \
 	google-chrome visual-studio-code-bin rustdesk-bin elecwhat-bin
 
-echo "Setup is complete, please reboot your system."
+echo "Setup has finished configuring your computer. You must restart your computer to apply these changes."
