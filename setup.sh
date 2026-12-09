@@ -8,7 +8,7 @@ fi
 echo "Welcome to Setup."
 
 sudo sed -i 's/^#\?ParallelDownloads = .*/ParallelDownloads = 10/' /etc/pacman.conf
-sudo usermod -aG libvirt "$USER"
+sudo virsh net-autostart default && sudo usermod -aG libvirt "$USER"
 
 sudo pacman -Syu --needed --noconfirm \
 	dunst grim hyprland kitty slurp xdg-desktop-portal-hyprland \
