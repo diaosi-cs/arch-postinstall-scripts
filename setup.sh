@@ -8,7 +8,6 @@ fi
 echo "Welcome to Setup."
 
 sudo sed -i 's/^#\?ParallelDownloads = .*/ParallelDownloads = 10/' /etc/pacman.conf
-sudo virsh net-autostart default && sudo usermod -aG libvirt "$USER"
 
 sudo pacman -Syu --needed --noconfirm \
 	dunst grim hyprland kitty slurp xdg-desktop-portal-hyprland \
@@ -21,6 +20,7 @@ sudo pacman -Syu --needed --noconfirm \
 	qemu-desktop edk2-ovmf dnsmasq mpv github-cli fastfetch
 
 sudo systemctl enable power-profiles-daemon thermald libvirtd.socket sddm
+sudo virsh net-autostart default && sudo usermod -aG libvirt "$USER"
 
 if ! command -v paru &> /dev/null; then
 	sudo pacman -S --needed --noconfirm base-devel git
