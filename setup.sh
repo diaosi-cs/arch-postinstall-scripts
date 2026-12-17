@@ -17,7 +17,7 @@ sudo pacman -Syu --needed --noconfirm \
 	network-manager-applet blueman bluez-obex power-profiles-daemon thermald \
 	nwg-look gnome-themes-extra hplip fcitx5-configtool fcitx5-chinese-addons \
 	gnome-text-editor papers loupe gnome-calculator virt-manager \
-	qemu-desktop edk2-ovmf dnsmasq mpv github-cli fastfetch
+	qemu-desktop dnsmasq mpv github-cli fastfetch
 
 sudo systemctl enable power-profiles-daemon thermald libvirtd.socket sddm
 sudo virsh net-autostart default && sudo usermod -aG libvirt "$USER"
